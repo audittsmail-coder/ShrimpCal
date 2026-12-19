@@ -230,7 +230,8 @@ header .count{
   border-radius:12px;
   border:1px solid #1a2f4d;
   padding:12px 10px;
-  margin-bottom:14px;
+  margin:0 auto 14px;
+  max-width:220px;
 }
 .readout input{
   -webkit-appearance:none;
